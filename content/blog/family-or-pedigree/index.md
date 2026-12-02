@@ -3,7 +3,7 @@ title: "Family or Pedigree? Allocating Related Lines in Sparse and P-rep Multi-E
 date: "2026-11-23"
 summary: "When seed only covers some locations, which related lines should go where? We use a pre-registered simulation benchmark to see how much family and pedigree information really help."
 tags: ["Experimental design", "Plant breeding", "Mixed models"]
-cover: "figures/cover.png"
+cover: "figures/preview-2026-12.png"
 coverAlt: "Headline: 1 in 5 families missed a location under classical allocation. One family's plots sit at only two of four locations under classical allocation and at all four under family-aware allocation"
 code: "https://github.com/DidierMurilloF/METFamilyAllocationBlog"
 ---
