@@ -4,7 +4,7 @@ date: "2026-11-23"
 summary: "When seed only covers some locations, which related lines should go where? We use a pre-registered simulation benchmark to see how much family and pedigree information really help."
 tags: ["Experimental design", "Plant breeding", "Mixed models"]
 cover: "figures/cover.png"
-coverAlt: "Four location panels with coloured dots, one colour per family, illustrating related lines spread across testing locations"
+coverAlt: "Headline: 1 in 5 families missed a location under classical allocation. One family's plots sit at only two of four locations under classical allocation and at all four under family-aware allocation"
 code: "https://github.com/DidierMurilloF/METFamilyAllocationBlog"
 ---
 
