@@ -33,6 +33,20 @@ export const projects = [
     links: [],
   },
   {
+    name: "Family or Pedigree?",
+    kind: "Experimental design · write-up",
+    short: "Does family or pedigree information improve how related lines are allocated across locations?",
+    summary:
+      "A pre-registered simulation benchmark of family-aware, pedigree-aware and classical allocation in sparse and p-rep multi-environment trials, and how much the spread of relatives improves model-based precision.",
+    tech: ["R", "Experimental design", "Mixed models", "Simulation"],
+    visual: "design",
+    visualLabel: "Field layout illustration of related lines spread across locations",
+    links: [
+      { label: "Write-up", href: "/blog/family-or-pedigree" },
+      { label: "Code", href: "https://github.com/DidierMurilloF/METFamilyAllocationBlog" },
+    ],
+  },
+  {
     name: "Likelihood vs Accuracy",
     kind: "Predictive modeling · write-up",
     short: "Why a higher REML likelihood doesn't guarantee better genotype predictions.",

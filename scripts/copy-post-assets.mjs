@@ -1,4 +1,5 @@
-// Copies each post's images and files from content/blog/<slug>/ to
+// Copies each post's images and files (including self-contained HTML pages,
+// such as an appendix) from content/blog/<slug>/ to
 // public/blog/<slug>/ so they are served at /blog/<slug>/<file>.
 // Runs automatically before `npm run dev` and `npm run build`.
 import fs from "node:fs";
@@ -6,7 +7,7 @@ import path from "node:path";
 
 const SRC = path.join(process.cwd(), "content", "blog");
 const OUT = path.join(process.cwd(), "public", "blog");
-const ASSET = /\.(png|jpe?g|gif|svg|webp|avif|mp4|webm|pdf|csv|zip)$/i;
+const ASSET = /\.(png|jpe?g|gif|svg|webp|avif|mp4|webm|pdf|csv|zip|html)$/i;
 
 fs.rmSync(OUT, { recursive: true, force: true });
 

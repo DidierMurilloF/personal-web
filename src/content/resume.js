@@ -129,6 +129,7 @@ export const resume = {
   ],
 
   writing: [
+    { title: "Family or Pedigree? Allocating Related Lines in Sparse and P-rep Multi-Environment Trials", href: "https://didiermurillo.com/blog/family-or-pedigree" },
     { title: "Likelihood vs Prediction Accuracy in Mixed Models", href: "https://didiermurillo.com/blog/likelihood-vs-accuracy" },
     { title: "Smoothers in the Field: GAMs for Spatial Trends in Plant Breeding Trials", href: "https://didiermurillo.com/blog/pheno-gams" },
   ],

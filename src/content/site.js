@@ -95,6 +95,7 @@ export const collab = {
       proof: [
         { label: "FielDHub", href: "https://cran.r-project.org/package=FielDHub" },
         { label: "PhenoGAMs", href: "/blog/pheno-gams" },
+        { label: "Family or Pedigree?", href: "/blog/family-or-pedigree" },
       ],
     },
     {
